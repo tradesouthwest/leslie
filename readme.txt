@@ -1,6 +1,8 @@
-= Leslie =
+=== Leslie ===
 Author: Larry Judd Oliver Tradesouthwest
 Author URI: http://tradesouthwest.com
+Theme Name: Leslie
+Text Domain: leslie
 Theme URI: https://themes.tradesouthwest.com/wordpress/leslie/
 * by Larry Judd Oliver @tradesouthwest
 * built on the Gridiculous Responsive Grid Boilerplate http://gridiculo.us/
@@ -42,6 +44,9 @@ Social Media Icons are from their respective media source
  * @link       https://github.com/thomasgriffin/TGM-Plugin-Activation
 
 == CHANGELOG ==
+= v 1.3.1
+Tested on php 8.3
+Tested on WP 6.8.3
 
 = v.1.3 February 24th, 2021 =
 * Added language support files

@@ -3,9 +3,9 @@ Theme Name:   Leslie
 Description:  Theme has three layouts you can use to make three types of page layouts. Single posts pages and regular blog page content are displayed with content on the right and a sidebar and a navigation bar each to the left. Individual Pages that you create are displayed with content in the middle and sidebar/menu on each side of content. There is a third layout that you can have by using the template named "Portfolio Page" to show custom posts on the far right, tiled vertically kind of like a gallery. These custom posts have their own editor and the plugin for it is installable from within the theme. Options to add social media links with icons; change link colors, background and header image. Theme uses a responsive framework but is not fully optimized for all screens. As of v. 1.3 there is option to change footer text. Demo at https://leadspilot.com/leslie/
 Tags:         two-columns, three-columns, left-sidebar, custom-background, custom-header, editor-style, theme-options, translation-ready
 Copyright:    Larry Judd 2021 - Tradesouthwest, http://tradesouthwest.com
-Version:      1.3
-Tested up to: 5.6.2
-Requires PHP: 5.4
+Version:      1.3.1
+Tested up to: 6.8.3
+Requires PHP: 8.1
 Author:       Tradesouthwest
 Author URI:   http://tradesouthwest.com
 Theme URI:    https://themes.tradesouthwest.com/wordpress/leslie/
