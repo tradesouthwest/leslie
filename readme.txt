@@ -1,8 +1,7 @@
-Theme Name: Leslie
+= Leslie =
 Author: Larry Judd Oliver Tradesouthwest
 Author URI: http://tradesouthwest.com
 Theme URI: https://themes.tradesouthwest.com/wordpress/leslie/
-Tested Up To: 6.8.2
 * by Larry Judd Oliver @tradesouthwest
 * built on the Gridiculous Responsive Grid Boilerplate http://gridiculo.us/
 
